@@ -1,0 +1,25 @@
+.favorites-page {
+  padding: 48px 0;
+  min-height: 60vh;
+}
+
+.empty-favorites {
+  text-align: center;
+  padding: 80px 20px;
+  color: #757575;
+}
+
+.empty-favorites svg {
+  margin: 0 auto 24px;
+}
+
+.empty-favorites h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.empty-favorites p {
+  margin-bottom: 32px;
+}
